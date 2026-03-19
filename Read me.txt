@@ -1,0 +1,4 @@
+CTRL SHIFT P
+Git Clone
+Cola o link do repositorio
+seja feliz
